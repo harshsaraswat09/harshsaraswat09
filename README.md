@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hi there! <br>I’m Harsh, a FullStack engineer based in Bhopal. I like building clean, modern interfaces with smooth animations and keeping things simple.<br><br>These days I’m focused on:<br><br>• React, TypeScript, Tailwind<br>• UI components with subtle motion<br>• Small, thoughtful projects with polish
-
+Hi there! <br>I’m Harsh, a FullStack engineer based in Bhopal. I like building clean, modern interfaces with smooth animations and keeping things simple.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/harsh-saraswat-775404251) 
